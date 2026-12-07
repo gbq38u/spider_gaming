@@ -1,4 +1,6 @@
-https://github.com/user-attachments/assets/8fedbcef-35fa-4909-a90e-01e50d04be16
+
+https://github.com/user-attachments/assets/91e675b9-739c-4547-ad61-fe5c3fad0033
+
 
 # Motion System Design
 
